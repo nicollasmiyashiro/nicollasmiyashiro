@@ -14,3 +14,10 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+## 🏆 Conquistas
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/racoelhoo/toalha.dev/main/historico/2025-2-operacao-natal/1o-lugar/badge.png" alt="1º Lugar - Operação Natal 2025/2" width="300"/>
+
+  **🥇 1º Lugar - Operação Natal 2025/2 | toalha.dev**
+</div>
